@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Cabina 360",
+    "slug": "cabina-360",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Cabina 360 necesita acceso a la cámara para grabar videos de 360°.",
+        "NSMicrophoneUsageDescription": "Cabina 360 necesita acceso al micrófono para grabar audio con tus videos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#09090b",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Cabina 360 necesita acceso a la cámara para grabar videos de 360°.",
+          "microphonePermission": "Cabina 360 necesita acceso al micrófono para grabar audio con tus videos.",
+          "recordAudioAndroid": true
+        }
+      ]
+    ]
+  }
+}
